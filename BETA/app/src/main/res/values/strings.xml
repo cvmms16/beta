@@ -1,3 +1,4 @@
+<resources>
 <!-- Mensagens de carregamento -->
 <string name="carregando_viagens">Carregando viagens...</string>
 <string name="carregando_onibus">Carregando frota...</string>
@@ -16,7 +17,6 @@
 <string name="adicionar_passageiro">Adicionar passageiro</string>
 <string name="ir_para_reservas">Ir para reservas</string>
 
-<resources>
     <string name="app_name">BETA</string>
 
     <!-- Estados da tela principal -->
