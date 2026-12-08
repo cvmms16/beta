@@ -4,6 +4,7 @@ package com.example.beta.viewmodel
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.beta.R
 import com.example.beta.UiState
 import com.example.beta.data.AppDatabase
 import com.example.beta.model.Onibus
