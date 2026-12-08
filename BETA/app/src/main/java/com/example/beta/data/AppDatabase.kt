@@ -5,6 +5,7 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import com.example.beta.dao.ViagemDao
+import com.example.beta.dao.OnibusDao
 import com.example.beta.model.*
 
 @Database(
@@ -21,6 +22,7 @@ import com.example.beta.model.*
 abstract class AppDatabase : RoomDatabase() {
 
     abstract fun viagemDao(): ViagemDao
+    abstract fun onibusDao(): OnibusDao
 
     companion object {
 
