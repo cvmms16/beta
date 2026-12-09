@@ -145,29 +145,35 @@ As sugestões foram analisadas e utilizadas como apoio nos ajustes do arquivo `P
 
 O código foi analisado durante o desenvolvimento, considerando sua integração com os demais arquivos e funcionalidades do aplicativo.
 
-## 8.3. Integrante 3
+## 8.3. Alexsandro Soares
 
-**Nome:** [Preencher]
+### Funcionalidade desenvolvida: Gerenciamento de ônibus com integração ao banco de dados Room e organização em camadas.
 
-**Funcionalidade ou atividade desenvolvida:** [Descrever]
+### Ferramenta de IA: ChatGPT (OpenAI).
 
-**Ferramenta de IA utilizada:** [Informar]
+### Pastas e arquivos envolvidos
+
+- model/ – Onibus.kt: define os dados do ônibus.
+- dao/ – OnibusDao.kt: realiza cadastro, consulta, atualização e exclusão.
+- repository/ – OnibusRepository.kt: conecta o DAO ao ViewModel.
+- viewmodel/ – OnibusViewModel.kt: controla os dados, operações e estados da tela.
+- data/ – AppDatabase.kt: disponibiliza o banco de dados e o DAO.
 
 ### Prompt utilizado
 
-[Colar o prompt enviado à ferramenta de IA.]
+"Analise a estrutura do meu projeto Android em Kotlin e me ajude a implementar o gerenciamento de ônibus utilizando Room, verificando o que já existe e evitando duplicação de código."
 
 ### Resposta e sugestões da IA
 
-[Descrever brevemente as orientações ou soluções apresentadas pela ferramenta.]
+A IA orientou a integração entre DAO, Repository e ViewModel, utilizando Room, corrotinas, StateFlow e UiState, além de indicar a conexão com a interface em Jetpack Compose.
 
 ### Alterações realizadas
 
-[Explicar o que foi aproveitado, modificado ou descartado na resposta da IA.]
+Foram organizadas as operações de cadastro, consulta, atualização e exclusão de ônibus, integrando as camadas do sistema.
 
 ### Validação
 
-[Informar se o código ou a solução foi testado e qual foi o resultado.]
+Os arquivos foram analisados e apresentaram a estrutura esperada. A compilação, os testes no banco de dados e a validação da tela ainda precisam ser realizados no Android Studio.
 
 ---
 
