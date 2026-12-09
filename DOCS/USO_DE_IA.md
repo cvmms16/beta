@@ -177,32 +177,96 @@ Os arquivos foram analisados e apresentaram a estrutura esperada. A compilação
 
 ---
 
-## 8.4. Integrante 4
+## 8.4. Julia Allana
 
-**Nome:** [Preencher]
+**Funcionalidades e atividades desenvolvidas:** Organização da estrutura do projeto, implementação e ajustes relacionados às entidades do banco de dados, integração das camadas DAO, Repository e Data, correção de erros, configuração visual e identidade do aplicativo Beta.
 
-**Funcionalidade ou atividade desenvolvida:** [Descrever]
+**Ferramenta de IA utilizada:** ChatGPT (OpenAI).
 
-**Ferramenta de IA utilizada:** [Informar]
+### Prompts utilizados
 
-### Prompt utilizado
+Durante o desenvolvimento, foram realizadas consultas em diferentes etapas. Abaixo estão os principais prompts, organizados de acordo com as atividades realizadas:
 
-[Colar o prompt enviado à ferramenta de IA.]
+**1. Análise e organização do projeto**
 
-### Resposta e sugestões da IA
+> Analise a estrutura do meu projeto Beta em Kotlin no Android Studio e me ajude a entender o que precisa ser feito de acordo com o PRD. Verifique os arquivos existentes, as entidades e a organização das pastas, sem modificar partes que já estão corretas.
 
-[Descrever brevemente as orientações ou soluções apresentadas pela ferramenta.]
+**2. Modelagem das entidades e relacionamentos**
+
+> Me ajude a organizar as entidades do projeto Beta, considerando Passageiro, Viagem, Ônibus, Reserva e Pagamento. Explique como essas entidades devem se relacionar e como representar essas relações utilizando Room no Kotlin.
+
+**3. Correção da entidade Reserva**
+
+> Analise o arquivo reserva.kt e faça os ajustes necessários para que a entidade Reserva tenha os relacionamentos corretos com Passageiro, Viagem e Ônibus, utilizando @Entity, chaves estrangeiras e índices. Verifique também se o childColumns da chave estrangeira de Viagem está apontando para viagemId.
+
+**4. Implementação das camadas do banco de dados**
+
+> Me ajude a organizar os arquivos DAO, Repository e Data do projeto Beta utilizando Room. Quero que as operações do banco de dados estejam integradas corretamente e que o código respeite a estrutura que já existe no projeto.
+
+**5. Implementação dos estados da interface**
+
+> Me ajude a implementar e compreender os estados da tela do aplicativo utilizando Kotlin. Preciso trabalhar com os estados Carregando, Vazio, Erro e Sucesso, considerando a comunicação entre ViewModel, Repository e DAO.
+
+**6. Correção de erros no Android Studio**
+
+> Analise o erro que apareceu no Android Studio e me explique como corrigir. Quero que você considere as versões e configurações que já estão no meu projeto, sem adicionar dependências desnecessárias ou modificar arquivos que não precisam ser alterados.
+
+**7. Configuração do Gradle e Kotlin**
+
+> Me ajude a corrigir os erros de configuração do Gradle no projeto Beta. Verifique os plugins, o KSP, a versão do Java e o jvmTarget, mantendo a compatibilidade com as versões utilizadas no projeto.
+
+**8. Organização das strings**
+
+> Analise o arquivo strings.xml e me ajude a corrigir sua estrutura, garantindo que todas as strings estejam dentro da tag resources e que o XML esteja organizado corretamente.
+
+**9. Identidade visual e cores**
+
+> Me ajude a configurar as cores do aplicativo Beta no arquivo Color.kt e a ajustar o Theme.kt para utilizar as cores da identidade visual do projeto, mantendo a possibilidade de tema claro e escuro.
+
+**10. Criação e configuração do ícone**
+
+> Me ajude a criar um ícone para o aplicativo Beta nas dimensões 512x512 e a configurar os arquivos ic_launcher.xml e ic_launcher_round.xml para utilizar a nova imagem, sem prejudicar a estrutura original do projeto.
+
+**11. Organização dos arquivos e pastas**
+
+> Me oriente a organizar os arquivos do projeto no Android Studio, incluindo a criação da pasta loja na raiz do projeto e a inclusão do arquivo icone-512.png no local correto.
+
+### Respostas e sugestões da IA
+
+A IA auxiliou na compreensão da arquitetura do aplicativo e na identificação dos ajustes necessários para integrar as diferentes partes do sistema.
+
+Entre as principais orientações recebidas, destacam-se:
+
+- Utilização do Room para persistência local dos dados;
+- Organização das entidades e de seus relacionamentos por meio de chaves estrangeiras e índices;
+- Separação das responsabilidades entre DAO, Repository, Data e ViewModel;
+- Organização dos estados da interface;
+- Correção de configurações do Gradle, Kotlin e KSP;
+- Ajustes na estrutura do arquivo strings.xml;
+- Configuração das cores e do tema do aplicativo;
+- Orientações para criação e configuração do ícone do Beta.
 
 ### Alterações realizadas
 
-[Explicar o que foi aproveitado, modificado ou descartado na resposta da IA.]
+Com base nas orientações, foram realizadas análises, correções e modificações em diferentes arquivos do projeto, principalmente:
+
+- Organização e ajustes nas entidades do pacote `model`;
+- Correções relacionadas à entidade `Reserva`;
+- Ajustes nos arquivos DAO;
+- Organização do Repository e da camada Data;
+- Alterações no arquivo `strings.xml`;
+- Configuração das cores em `Color.kt`;
+- Ajustes no `Theme.kt`;
+- Criação e inclusão do ícone do aplicativo na pasta `loja`;
+- Correções e verificações nas configurações do projeto Android.
+
+As sugestões foram adaptadas à estrutura existente e às orientações do professor. As partes que estavam sendo desenvolvidas por outros integrantes foram preservadas para evitar conflitos entre as alterações e os commits da equipe.
 
 ### Validação
 
-[Informar se o código ou a solução foi testado e qual foi o resultado.]
+Durante o desenvolvimento, foram realizadas verificações no Android Studio e uma compilação apresentou o resultado **BUILD SUCCESSFUL**. Posteriormente, surgiram novos problemas relacionados à configuração da JVM do Gradle e à propriedade `jvmTarget`, que precisaram de ajustes.
 
----
-
+Por isso, a validação final depende da conclusão dessas correções, de uma nova compilação e dos testes de funcionamento do aplicativo.
 ## 8.5. Integrante 5
 
 **Nome:** [Preencher]
