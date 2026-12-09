@@ -1,3 +1,4 @@
+
 package com.example.beta.dao
 
 import androidx.room.*
@@ -24,19 +25,19 @@ interface ViagemDao {
 
     // Cadastrar os dados.
     @Insert
-    suspend fun inserirViagem(viagem: Viagem)
+    suspend fun inserirViagem(viagem: Viagem): Long
 
     @Insert
-    suspend fun inserirOnibus(onibus: Onibus)
+    suspend fun inserirOnibus(onibus: Onibus): Long
 
     @Insert
-    suspend fun inserirPassageiro(passageiro: Passageiro)
+    suspend fun inserirPassageiro(passageiro: Passageiro): Long
 
     @Insert
-    suspend fun inserirReserva(reserva: Reserva)
+    suspend fun inserirReserva(reserva: Reserva): Long
 
     @Insert
-    suspend fun inserirPagamento(pagamento: Pagamento)
+    suspend fun inserirPagamento(pagamento: Pagamento): Long
 
     // Atualizar dados.
     @Update
