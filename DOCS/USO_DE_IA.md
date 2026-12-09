@@ -115,31 +115,35 @@ A implementação ainda precisa passar pela compilação e pelos testes no Andro
 
 ---
 
-## 8.2. Integrante 2
+ ## 8.2. Laryssa Domingos
 
-**Nome:** [Preencher]
+**Funcionalidade desenvolvida:** Implementação e ajustes relacionados à tela de pagamentos e organização das strings do aplicativo.
 
-**Funcionalidade ou atividade desenvolvida:** [Descrever]
-
-**Ferramenta de IA utilizada:** [Informar]
+**Ferramentas de IA utilizadas:** ChatGPT e Gemini.
 
 ### Prompt utilizado
 
-[Colar o prompt enviado à ferramenta de IA.]
+Como as orientações ocorreram em diferentes mensagens, o texto abaixo representa uma síntese das solicitações realizadas:
+
+> Ajude-me a compreender e desenvolver o arquivo Pagamentos.kt utilizando Kotlin e Jetpack Compose. Explique como organizar os componentes da tela de pagamentos e como utilizar as strings do aplicativo, respeitando a estrutura já existente no projeto.
 
 ### Resposta e sugestões da IA
 
-[Descrever brevemente as orientações ou soluções apresentadas pela ferramenta.]
+As ferramentas de IA auxiliaram na compreensão e organização do código, oferecendo orientações sobre:
+
+- Estruturação dos componentes da tela de pagamentos;
+- Utilização de Kotlin e Jetpack Compose;
+- Organização e utilização das strings do aplicativo;
+- Identificação e correção de possíveis erros no código;
+- Adaptação dos elementos da interface às necessidades do projeto.
 
 ### Alterações realizadas
 
-[Explicar o que foi aproveitado, modificado ou descartado na resposta da IA.]
+As sugestões foram analisadas e utilizadas como apoio nos ajustes do arquivo `Pagamentos.kt` e na organização das strings. As orientações foram adaptadas de acordo com a estrutura e os requisitos do aplicativo Beta Turismo.
 
 ### Validação
 
-[Informar se o código ou a solução foi testado e qual foi o resultado.]
-
----
+O código foi analisado durante o desenvolvimento, considerando sua integração com os demais arquivos e funcionalidades do aplicativo.
 
 ## 8.3. Integrante 3
 
