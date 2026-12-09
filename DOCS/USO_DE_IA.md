@@ -296,7 +296,6 @@ Durante o desenvolvimento, foram realizadas consultas em diferentes etapas. Abai
 **5. Correção das funções de estado da MainActivity**
 
 > Analise o arquivo MainActivity.kt e identifique o motivo de um erro relacionado à inferência de tipos nas funções EstadoCarregando, EstadoVazio e EstadoErro. Remova apenas os parâmetros genéricos <T> dessas funções, mantendo o conteúdo visual e as demais partes do arquivo sem alterações. Após a correção, verifique se o arquivo compila sem erros.
-
 ### Respostas e sugestões da IA
 
 As ferramentas de Inteligência Artificial auxiliaram na análise da estrutura do projeto e na compreensão de problemas encontrados durante o desenvolvimento.
@@ -321,12 +320,11 @@ Também foram revisadas as configurações necessárias para o ambiente Android,
 
 Além disso, as solicitações e intervenções realizadas com o auxílio das ferramentas de IA foram organizadas para compor a documentação do projeto. As sugestões foram avaliadas de acordo com a estrutura existente, evitando alterações desnecessárias em arquivos desenvolvidos por outros integrantes.
 
-Na `MainActivity`, foram verificadas as funções auxiliares `EstadoCarregando`, `EstadoVazio` e `EstadoErro`. Essas funções foram confirmadas sem os parâmetros genéricos desnecessários, mantendo a implementação visual original.
-
+Na `MainActivity`, foram verificadas as funções auxiliares `EstadoCarregando`, `EstadoVazio` e `EstadoErro`. Essas funções foram ajustadas sem os parâmetros genéricos desnecessários, mantendo a implementação visual original.
 ### Validação
 
 Durante o desenvolvimento, as alterações foram revisadas no Android Studio e os problemas apresentados durante a configuração do ambiente foram analisados. Algumas configurações precisaram de ajustes adicionais, especialmente em relação à compatibilidade entre o Gradle, o Kotlin e a JVM.
 
-A integração do tema e as demais modificações também foram consideradas em relação à estrutura já existente no aplicativo.
+A integração do tema e as demais modificações foram consideradas em relação à estrutura já existente no aplicativo.
 
-As funções auxiliares da `MainActivity` foram verificadas no próprio arquivo e não apresentaram erros no editor. A compilação do projeto por meio da tarefa `assembleDebug` também foi executada sem mensagens de erro após a correção dos parâmetros genéricos. A validação final do funcionamento completo ainda depende da execução e dos testes no dispositivo ou emulador.
+As funções auxiliares da `MainActivity` foram verificadas no próprio arquivo e não apresentaram erros no editor. A compilação do projeto por meio da tarefa `assembleDebug` também foi executada sem mensagens de erro após a correção dos parâmetros genéricos. A validação final do funcionamento completo depende da execução e dos testes no dispositivo ou emulador.
