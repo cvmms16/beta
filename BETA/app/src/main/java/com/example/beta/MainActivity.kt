@@ -24,6 +24,7 @@ import com.example.beta.model.Pagamento
 import com.example.beta.model.Passageiro
 import com.example.beta.model.Reserva
 import com.example.beta.model.Viagem
+import com.example.beta.ui.theme.BETATheme
 import java.util.Locale
 
 private val Azul = Color(0xFF174A7E)
@@ -37,11 +38,9 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            MaterialTheme(colorScheme = lightColorScheme(
-                primary = Azul, secondary = AzulClaro, tertiary = Amarelo,
-                background = Fundo, surface = Color.White, onPrimary = Color.White,
-                onBackground = Texto, onSurface = Texto
-            )) { BetaTurismo() }
+            BETATheme {
+                BetaTurismo()
+            }
         }
     }
 }
@@ -114,12 +113,13 @@ fun BetaTurismo() {
                         Titulo("Viagens cadastradas")
                         TextButton(onClick = { tela = "frota" }) { Text("Frota") }
                     }
-                    when (viagensState) {
+                    val viagensUi = viagensState
+                    when (val state = viagensUi) {
                         UiState.Carregando -> EstadoCarregando("Carregando viagens...")
                         UiState.Vazio -> EstadoVazio("Você ainda não cadastrou nenhuma viagem.")
-                        is UiState.Erro -> EstadoErro(viagensState.mensagem)
+                        is UiState.Erro -> EstadoErro(state.mensagem)
                         is UiState.Sucesso -> {
-                            val lista = viagensState.dados
+                            val lista = state.dados
                             if (lista.isEmpty()) EstadoVazio("Você ainda não cadastrou nenhuma viagem.")
                             else LazyColumn(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                 items(lista) { viagem ->
@@ -155,12 +155,13 @@ fun BetaTurismo() {
                 }
                 "frota" -> {
                     Titulo("Frota de ônibus")
-                    when (onibusState) {
+                    val onibusUi = onibusState
+                    when (val state = onibusUi) {
                         UiState.Carregando -> EstadoCarregando("Carregando frota...")
                         UiState.Vazio -> EstadoVazio("Nenhum ônibus cadastrado.")
-                        is UiState.Erro -> EstadoErro(onibusState.mensagem)
+                        is UiState.Erro -> EstadoErro(state.mensagem)
                         is UiState.Sucesso -> {
-                            val lista = onibusState.dados
+                            val lista = state.dados
                             if (lista.isEmpty()) EstadoVazio("Nenhum ônibus cadastrado.")
                             else LazyColumn(Modifier.weight(1f)) {
                                 items(lista) { bus -> Card(Modifier.fillMaxWidth().padding(bottom = 8.dp)) { Column(Modifier.padding(12.dp)) {
@@ -179,12 +180,13 @@ fun BetaTurismo() {
                         Button(onClick = { passageiroEditando = 0; mostrarPassageiro = true }) { Text("+ Adicionar") }
                     }
                     OutlinedTextField(busca, { busca = it }, label = { Text("Buscar por nome ou CPF") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
-                    when (passageirosState) {
+                    val passageirosUi = passageirosState
+                    when (val state = passageirosUi) {
                         UiState.Carregando -> EstadoCarregando("Carregando passageiros...")
                         UiState.Vazio -> EstadoVazio("Nenhum passageiro encontrado.")
-                        is UiState.Erro -> EstadoErro(passageirosState.mensagem)
+                        is UiState.Erro -> EstadoErro(state.mensagem)
                         is UiState.Sucesso -> {
-                            val lista = passageirosState.dados.filter { it.nome.contains(busca, true) || it.cpf.contains(busca, true) }
+                            val lista = state.dados.filter { it.nome.contains(busca, true) || it.cpf.contains(busca, true) }
                             if (lista.isEmpty()) EstadoVazio("Nenhum passageiro encontrado.")
                             else LazyColumn(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 items(lista) { p -> Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(12.dp)) {
@@ -205,12 +207,13 @@ fun BetaTurismo() {
                         Titulo("Reservas")
                         Button(onClick = { mensagem = ""; mostrarReserva = true }) { Text("+ Nova") }
                     }
-                    when (reservasState) {
+                    val reservasUi = reservasState
+                    when (val state = reservasUi) {
                         UiState.Carregando -> EstadoCarregando("Carregando reservas...")
                         UiState.Vazio -> EstadoVazio("Nenhuma reserva cadastrada. Cadastre passageiros, viagens e ônibus primeiro.")
-                        is UiState.Erro -> EstadoErro(reservasState.mensagem)
+                        is UiState.Erro -> EstadoErro(state.mensagem)
                         is UiState.Sucesso -> {
-                            val lista = reservasState.dados
+                            val lista = state.dados
                             if (lista.isEmpty()) EstadoVazio("Nenhuma reserva cadastrada. Cadastre passageiros, viagens e ônibus primeiro.")
                             else LazyColumn(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 items(lista) { r ->
@@ -236,12 +239,13 @@ fun BetaTurismo() {
                         Titulo("Pagamentos")
                         Button(onClick = { mensagem = ""; mostrarPagamento = true }) { Text("+ Registrar") }
                     }
-                    when (pagamentosState) {
+                    val pagamentosUi = pagamentosState
+                    when (val state = pagamentosUi) {
                         UiState.Carregando -> EstadoCarregando("Carregando pagamentos...")
                         UiState.Vazio -> EstadoVazio("Nenhum pagamento registrado. Crie uma reserva primeiro.")
-                        is UiState.Erro -> EstadoErro(pagamentosState.mensagem)
+                        is UiState.Erro -> EstadoErro(state.mensagem)
                         is UiState.Sucesso -> {
-                            val lista = pagamentosState.dados
+                            val lista = state.dados
                             if (lista.isEmpty()) EstadoVazio("Nenhum pagamento registrado. Crie uma reserva primeiro.")
                             else LazyColumn(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 items(lista) { pg ->
@@ -430,7 +434,7 @@ private fun BotaoVoltar(aoClicar: () -> Unit) {
 private fun moeda(valor: Double): String = "R$ " + String.format(Locale("pt", "BR"), "%.2f", valor)
 
 @Composable
-fun <T> EstadoCarregando(mensagem: String) {
+fun EstadoCarregando(mensagem: String) {
     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         CircularProgressIndicator()
         Text(mensagem, modifier = Modifier.padding(top = 16.dp), color = Cinza)
@@ -438,14 +442,14 @@ fun <T> EstadoCarregando(mensagem: String) {
 }
 
 @Composable
-fun <T> EstadoVazio(mensagem: String) {
+fun EstadoVazio(mensagem: String) {
     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         Text(mensagem, modifier = Modifier.padding(16.dp), color = Cinza, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
     }
 }
 
 @Composable
-fun <T> EstadoErro(mensagem: String) {
+fun EstadoErro(mensagem: String) {
     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         Text("Erro: $mensagem", modifier = Modifier.padding(16.dp), color = MaterialTheme.colorScheme.error, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
     }
