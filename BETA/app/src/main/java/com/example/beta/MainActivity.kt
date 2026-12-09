@@ -1,7 +1,5 @@
 package com.example.beta
-import androidx.activity.viewModels
-import androidx.compose.ui.res.stringResource
-import com.example.beta.viewmodel.ViagemViewModel
+
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -28,7 +26,6 @@ import com.example.beta.ui.theme.BETATheme
 import java.util.Locale
 
 private val Azul = Color(0xFF174A7E)
-private val AzulClaro = Color(0xFF4D8FC7)
 private val Amarelo = Color(0xFFFFC928)
 private val Fundo = Color(0xFFF2F7FC)
 private val Texto = Color(0xFF172B3A)

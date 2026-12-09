@@ -267,26 +267,66 @@ As sugestões foram adaptadas à estrutura existente e às orientações do prof
 Durante o desenvolvimento, foram realizadas verificações no Android Studio e uma compilação apresentou o resultado **BUILD SUCCESSFUL**. Posteriormente, surgiram novos problemas relacionados à configuração da JVM do Gradle e à propriedade `jvmTarget`, que precisaram de ajustes.
 
 Por isso, a validação final depende da conclusão dessas correções, de uma nova compilação e dos testes de funcionamento do aplicativo.
-## 8.5. Integrante 5
+## 8.5. Cauane Victória
 
-**Nome:** [Preencher]
+**Funcionalidades e atividades desenvolvidas:** Análise das funcionalidades pendentes do aplicativo, organização e correção das configurações Gradle, integração do tema visual `BETATheme` à `MainActivity` e documentação das intervenções técnicas realizadas durante o desenvolvimento.
 
-**Funcionalidade ou atividade desenvolvida:** [Descrever]
+**Ferramentas de IA utilizadas:** Assistente de IA integrado ao VS Code, ChatGPT (OpenAI) e Claude (Anthropic).
 
-**Ferramenta de IA utilizada:** [Informar]
+### Prompts utilizados
 
-### Prompt utilizado
+Durante o desenvolvimento, foram realizadas consultas em diferentes etapas. Abaixo estão as principais solicitações, organizadas de acordo com as atividades realizadas:
 
-[Colar o prompt enviado à ferramenta de IA.]
+**1. Análise das funcionalidades pendentes**
 
-### Resposta e sugestões da IA
+> Analise a estrutura atual do aplicativo Beta e compare os arquivos existentes com os requisitos definidos para o projeto. Identifique funcionalidades que ainda precisam ser implementadas, possíveis integrações pendentes e inconsistências entre os arquivos, indicando os pontos que precisam de atenção.
 
-[Descrever brevemente as orientações ou soluções apresentadas pela ferramenta.]
+**2. Organização e correção das configurações Gradle**
+
+> Analise os arquivos Gradle do projeto Android e me ajude a organizar suas configurações para permitir a compilação e execução do aplicativo no Android Studio. Verifique os plugins, as versões das dependências, o catálogo de versões, as configurações do Kotlin e do ambiente de compilação. Identifique possíveis duplicações e incompatibilidades, preservando as configurações que já estão corretas.
+
+**3. Integração do tema visual na MainActivity**
+
+> Analise a MainActivity do projeto Beta e me ajude a integrar o tema visual `BETATheme`, que já foi configurado pela equipe. Substitua a utilização direta de `MaterialTheme` pela chamada correta do tema do aplicativo, realizando os imports necessários e preservando as demais funcionalidades e implementações existentes.
+
+**4. Documentação das intervenções realizadas**
+
+> Organize o registro das atividades realizadas com o auxílio da Inteligência Artificial durante o desenvolvimento do aplicativo. Descreva as orientações recebidas sobre análise do projeto, configuração do Gradle, integração do tema visual e correção de erros, utilizando uma linguagem formal e deixando claro que as decisões e a validação final permaneceram sob responsabilidade da equipe.
+
+**5. Correção das funções de estado da MainActivity**
+
+> Analise o arquivo MainActivity.kt e identifique o motivo de um erro relacionado à inferência de tipos nas funções EstadoCarregando, EstadoVazio e EstadoErro. Remova apenas os parâmetros genéricos <T> dessas funções, mantendo o conteúdo visual e as demais partes do arquivo sem alterações. Após a correção, verifique se o arquivo compila sem erros.
+
+### Respostas e sugestões da IA
+
+As ferramentas de Inteligência Artificial auxiliaram na análise da estrutura do projeto e na compreensão de problemas encontrados durante o desenvolvimento.
+
+Entre as principais orientações recebidas, destacam-se:
+
+- Verificação dos requisitos do aplicativo em comparação com os arquivos já implementados;
+- Identificação de funcionalidades e integrações que ainda precisavam ser verificadas;
+- Organização dos arquivos Gradle e análise das configurações dos plugins e das dependências;
+- Verificação de possíveis incompatibilidades entre as versões do Gradle, Kotlin e Java;
+- Orientações para integrar o `BETATheme` à `MainActivity`, respeitando a estrutura visual definida pela equipe;
+- Análise de erros apresentados pelo Android Studio e sugestões para sua correção;
+- Auxílio na organização da documentação sobre o uso da Inteligência Artificial no projeto;
+- Identificação de parâmetros genéricos desnecessários nas funções auxiliares de estado da `MainActivity`;
+- Orientação para corrigir `EstadoCarregando`, `EstadoVazio` e `EstadoErro`, removendo apenas o tipo `<T>` que não era utilizado.
 
 ### Alterações realizadas
 
-[Explicar o que foi aproveitado, modificado ou descartado na resposta da IA.]
+Com base nas orientações recebidas, foram realizadas análises e ajustes na configuração do projeto, principalmente nos arquivos relacionados ao Gradle e à integração do tema visual.
+
+Também foram revisadas as configurações necessárias para o ambiente Android, buscando manter a compatibilidade entre os plugins, as dependências e as versões utilizadas. Na `MainActivity`, foi trabalhada a integração do `BETATheme`, substituindo a configuração direta de `MaterialTheme` e preservando as demais funcionalidades existentes.
+
+Além disso, as solicitações e intervenções realizadas com o auxílio das ferramentas de IA foram organizadas para compor a documentação do projeto. As sugestões foram avaliadas de acordo com a estrutura existente, evitando alterações desnecessárias em arquivos desenvolvidos por outros integrantes.
+
+Na `MainActivity`, foram verificadas as funções auxiliares `EstadoCarregando`, `EstadoVazio` e `EstadoErro`. Essas funções foram confirmadas sem os parâmetros genéricos desnecessários, mantendo a implementação visual original.
 
 ### Validação
 
-[Informar se o código ou a solução foi testado e qual foi o resultado.]
+Durante o desenvolvimento, as alterações foram revisadas no Android Studio e os problemas apresentados durante a configuração do ambiente foram analisados. Algumas configurações precisaram de ajustes adicionais, especialmente em relação à compatibilidade entre o Gradle, o Kotlin e a JVM.
+
+A integração do tema e as demais modificações também foram consideradas em relação à estrutura já existente no aplicativo.
+
+As funções auxiliares da `MainActivity` foram verificadas no próprio arquivo e não apresentaram erros no editor. A compilação do projeto por meio da tarefa `assembleDebug` também foi executada sem mensagens de erro após a correção dos parâmetros genéricos. A validação final do funcionamento completo ainda depende da execução e dos testes no dispositivo ou emulador.
