@@ -12,7 +12,7 @@ interface OnibusDao {
 
     // Cadastrar um ônibus.
     @Insert
-    suspend fun inserirOnibus(onibus: Onibus)
+    suspend fun inserirOnibus(onibus: Onibus): Long
 
     // Atualizar os dados de um ônibus.
     @Update
